@@ -34,7 +34,7 @@ from hoops_ai.storage.metric_storage import MetricStorage
 class CustomGraphClassification(GraphClassification):
     """
     CUSTOM GraphClassification is a user-friendly wrapper around the GraphClassiication model.
-    It provides default hyperparameters and a way to dinaically change the Y in the supervise task.
+    It provides default hyperparameters and a way to dinamically change the Y in the supervise task.
     This allows multiple training from the same dataset by calling the method set_label_for_training 
     before calling hte FLowTrainer train method. 
 
